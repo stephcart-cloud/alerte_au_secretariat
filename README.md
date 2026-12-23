@@ -88,3 +88,24 @@ Les deux élèves doivent participer activement à la réalisation des missions.
 Cette activité a été conçue dans le cadre de la formation initiale des enseignants en Formation numérique.
 
 Elle vise à placer les élèves dans une situation concrète et contextualisée, où le tableur devient un véritable outil de travail et d'organisation.
+
+## 📜 Licence
+
+Ce projet est mis à disposition sous licence :
+
+**Creative Commons Attribution – Pas d’Utilisation Commerciale – Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0).**
+
+[Consulter la licence complète](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)
+
+Les documents pédagogiques de cette activité peuvent être réutilisés et adaptés dans les conditions prévues par cette licence.
+
+---
+
+## 👩‍🏫 Auteure
+
+**Stéphanie Cartesiani**
+
+Formation en enseignement – Section 3  
+B1 – Mathématiques et formation numérique  
+HELHa
+
